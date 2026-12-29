@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#263a2b">
+<meta name="description" content="Bellavita is a contemporary Italian dining concept. Explore a seasonal menu and try the interactive table reservation experience.">
+<title>Bellavita — Italian Table</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/serif.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/hero.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="header-inner">
+    <a class="wordmark" href="#home" aria-label="Bellavita home">bellavita<span>ITALIAN TABLE</span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#our-table">Our table</a><a href="#menu">Menu</a><button type="button" class="nav-gallery" data-gallery>Gallery</button><a href="#visit">Visit</a>
+    </nav>
+    <button class="button button-green desktop-book" data-book>Reserve a table</button>
+    <button class="mobile-menu" aria-label="Open menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="home">
+  <div class="hero-photo"></div>
+  <div class="hero-content">
+    <p class="eyebrow hero-label"><span></span> An Italian table, thoughtfully set.</p>
+    <h1>Life tastes<br> <em>better</em> together.</h1>
+    <p>Seasonal ingredients, unhurried evenings and the warmth of Italian hospitality.</p>
+    <button class="button button-cream" data-book>Reserve a table</button>
+    <a class="hero-link" href="#menu">Explore the menu</a>
+  </div>
+  <p class="hero-caption">Slow food. Good company. A little more life.</p>
+</section>
+<div class="opening-strip">
+  <div><span class="open-label">LUNCH</span><span>12:00 – 15:00</span></div>
+  <div class="strip-divider"></div>
+  <div><span class="open-label">DINNER</span><span>18:00 – 22:30</span></div>
+  <div class="strip-divider"></div>
+  <div><span class="open-label">OPEN</span><span>Tuesday – Sunday</span></div>
+</div>
+
+<section class="section story" id="our-table">
+  <div class="story-image image-frame">
+    <img src="assets/table.webp" alt="An Italian dining table with linen, glasses and fresh bread" loading="lazy" width="1000" height="1200">
+    <div class="photo-caption"><span>At our table</span><span>BUON APPETITO</span></div>
+  </div>
+  <div class="story-copy">
+    <p class="eyebrow"><span></span> THE BELLAVITA WAY</p>
+    <h2>Simply Italian.<br><em>Always generous.</em></h2>
+    <p>There is a certain joy in a perfectly made plate of pasta, a shared bottle of good wine and a table you never quite want to leave.</p>
+    <p>Our menu follows the rhythms of the kitchen: slow sauces, seasonal vegetables, fresh pasta and honest ingredients. The kind of cooking that feels like coming home.</p>
+    <div class="story-links"><a class="text-link" href="#menu">Discover our kitchen</a><button type="button" class="text-link" data-gallery>View gallery</button></div>
+  </div>
+</section>
+
+<section class="menu-section" id="menu">
+  <div class="section menu-wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow"><span></span> THE KITCHEN</p>
+        <h2>A taste of <em>Italy.</em></h2>
+      </div>
+      <p>Familiar favourites, made with care. Choose a course and find something worth lingering over.</p>
+    </div>
+    <div class="menu-layout">
+      <div class="menu-panel">
+        <div class="tab-list" role="tablist" aria-label="Menu categories">
+          <button role="tab" id="tab-antipasti" aria-controls="dishes" data-category="Antipasti" aria-selected="true">Antipasti</button>
+          <button role="tab" id="tab-pasta" aria-controls="dishes" data-category="Pasta" aria-selected="false" tabindex="-1">Pasta</button>
+          <button role="tab" id="tab-secondi" aria-controls="dishes" data-category="Secondi" aria-selected="false" tabindex="-1">Secondi</button>
+          <button role="tab" id="tab-dolci" aria-controls="dishes" data-category="Dolci" aria-selected="false" tabindex="-1">Dolci</button>
+        </div>
+        <div id="dishes" role="tabpanel" aria-labelledby="tab-antipasti" aria-live="polite"></div>
+        <div class="menu-bottom"><p>V Vegetarian · VG Vegan</p><button class="text-link" id="print-menu">Print full menu</button></div>
+      </div>
+      <figure class="dish-photo image-frame">
+        <img src="assets/food.webp" alt="Handmade tagliatelle with a slow-cooked ragù" loading="lazy" width="1000" height="1250">
+        <figcaption><span>From the kitchen</span> <em>Tagliatelle al ragù</em></figcaption>
+      </figure>
+    </div>
+    <p class="allergen-note">If you have an allergy or dietary requirement, please speak to your server before ordering.</p>
+  </div>
+</section>
+<section class="visit-section" id="visit">
+  <div class="visit-inner">
+    <div class="visit-main">
+      <p class="eyebrow hero-label"><span></span> SEE YOU AT THE TABLE</p>
+      <h2>Make room<br>for <em>the good things.</em></h2>
+      <p>A quiet lunch, a long dinner or an occasion worth celebrating. There is always a reason to get together.</p>
+      <button class="button button-cream" data-book>Find a table</button>
+    </div>
+    <div class="visit-details">
+      <h3>Our opening hours</h3>
+      <dl>
+        <div><dt>Tuesday – Friday</dt><dd>12:00 – 15:00<br>18:00 – 22:30</dd></div>
+        <div><dt>Saturday &amp; Sunday</dt><dd>12:00 – 15:00<br>18:00 – 22:30</dd></div>
+        <div><dt>Monday</dt><dd>Closed</dd></div>
+      </dl>
+      <p>Take a moment. Our table is yours.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <a class="wordmark" href="#home">bellavita<span>ITALIAN TABLE</span></a>
+    <div class="footer-nav"><a href="#our-table">Our table</a><a href="#menu">Menu</a><button class="text-link" data-book>Reservations</button></div>
+    <p>Portfolio concept · Fictional restaurant<br>Reservations are a demonstration only.</p>
+  </div>
+</footer>
+
+<dialog id="booking" aria-labelledby="booking-title">
+  <div class="dialog-shell">
+    <button class="close" aria-label="Close reservation" type="button" id="close-dialog">×</button>
+    <div id="booking-form-view">
+      <p class="eyebrow"><span></span> RESERVATIONS</p>
+      <h2 id="booking-title">A table for you.</h2>
+      <p class="dialog-intro">Choose your preferred date, time and party size.</p>
+      <form id="booking-form">
+        <div class="form-grid">
+          <label>Date<input type="date" id="booking-date" name="date" required></label>
+          <label>Guests<select id="guests" name="guests" required><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+        </div>
+        <fieldset><legend>Available times</legend><div class="time-slots" id="time-slots"></div><p id="date-notice" role="status"></p></fieldset>
+        <label>Your name<input name="name" id="guest-name" type="text" autocomplete="given-name" placeholder="First name" required maxlength="70"></label>
+        <p class="demo-note">This is a portfolio demonstration. No real table is reserved and no information is transmitted.</p>
+        <button type="submit" class="button button-green full" id="submit-booking">Confirm demo reservation</button>
+        <p class="form-error" id="form-error" role="alert"></p>
+      </form>
+    </div>
+    <div id="booking-success" hidden>
+      <p class="eyebrow"><span></span> DEMO RESERVATION</p>
+      <h2 id="booking-success-title">You're at the table.</h2>
+      <p id="success-copy"></p>
+      <dl id="reservation-details" class="reservation-details"></dl>
+      <p class="demo-note">This confirmation is a demonstration, not a real restaurant booking.</p>
+      <button class="button button-green full" type="button" id="done">Done</button>
+    </div>
+  </div>
+</dialog>
+<dialog id="gallery" aria-labelledby="gallery-title">
+  <div class="gallery-shell">
+    <div class="gallery-head"><h2 id="gallery-title">At Bellavita</h2><button class="close" type="button" id="close-gallery" aria-label="Close gallery">×</button></div>
+    <img id="gallery-image" src="assets/hero.webp" alt="The Bellavita dining room">
+    <div class="gallery-controls"><button type="button" class="text-link" id="gallery-prev">Previous</button><p id="gallery-caption" aria-live="polite"></p><button type="button" class="text-link" id="gallery-next">Next</button></div>
+  </div>
+</dialog>
+<section id="print-sheet" aria-hidden="true"></section>
+</body>
+</html>
